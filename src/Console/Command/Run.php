@@ -158,7 +158,8 @@ class Run extends Base
 
             $aClasses = $oComponent
                 ->findClasses('Cron\\Task')
-                ->whichImplement(Interfaces\Task::class);
+                ->whichImplement(Interfaces\Task::class)
+                ->whichCanBeInstantiated();
 
             foreach ($aClasses as $sClass) {
                 $aTasks[] = new $sClass();
