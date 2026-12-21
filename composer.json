@@ -49,6 +49,11 @@
             "Nails\\Cron\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Nails\\Cron\\": "tests/fixtures/"
+        }
+    },
     "extra": {
         "nails": {
             "moduleName": "cron",
